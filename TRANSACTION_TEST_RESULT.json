@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "network": "stellar:testnet",
+  "project": "09-ecommerce-identity-market",
+  "hash": "2cc56e94d2cba91298cd58b2e622497bcd71a32a53b45962d3bf7b578563128d",
+  "ledger": 2932966,
+  "source": "GBSYMZ62NAQNTEGE6RWXYYF4S6S4HBP5AK6CZPUN4LEWON4R56JVZJ6S",
+  "destination": "GDOLC5CRGHUVYBUQPUJK2VZR6PKVOXINT322FUACL6CDPUUMEOXDPBPP",
+  "amount": "1 XLM",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/2cc56e94d2cba91298cd58b2e622497bcd71a32a53b45962d3bf7b578563128d",
+  "testedAt": "2026-06-05T16:21:08.797Z"
+}

@@ -1,0 +1,1 @@
+export const assetPlan = { code: "MARKET_ESCROW", issuer: process.env.NEXT_PUBLIC_ASSET_ISSUER ?? 'GTEST_ASSET_ISSUER_REPLACE_ME', contract: process.env.NEXT_PUBLIC_ASSET_CONTRACT ?? 'CTEST_SAC_CONTRACT_REPLACE_ME', note: "Buyer escrow can settle in PHPC or USDC classic assets and bridge into Soroban through SAC." };
